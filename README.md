@@ -1,7 +1,5 @@
 # Actividad_boletin1
-¡Entendido! Quieres el README desde el punto 1 hasta el 5, incluyendo los datos de tu proyecto.
 
-# Boletín de Calificaciones
 
 ## Datos del proyecto
 
