@@ -16,11 +16,9 @@ Este proyecto consiste en crear una aplicación en C# que permite registrar las 
 
 El programa calcula el promedio de cada asignatura y determina si está aprobada, en recuperación o reprobada.
 
-## 2. Objetivo
 
-Aplicar los conocimientos básicos de programación en C#, utilizando variables, constantes, condiciones y controles de Windows Forms para calcular promedios y mostrar resultados académicos.
 
-## 3. Datos de entrada
+## 2. Datos de entrada
 
 Los datos que el usuario debe ingresar son:
 
@@ -30,7 +28,7 @@ Los datos que el usuario debe ingresar son:
 - **Calificaciones:** cuatro notas correspondientes a los cuatro períodos.
 - **Asistencia:** indicar si cumple con el mínimo de asistencia del 80 %.
 
-## 4. Proceso
+## 3. Proceso
 
 El programa realiza los siguientes pasos:
 
@@ -45,7 +43,7 @@ El programa realiza los siguientes pasos:
 6. Si el estudiante no cumple con la asistencia mínima del 80 %, la asignatura queda reprobada.
 7. Calcula el promedio general y cuenta las asignaturas aprobadas, en recuperación y reprobadas.
 
-## 5. Datos de salida
+## 4. Datos de salida
 
 El programa muestra:
 
